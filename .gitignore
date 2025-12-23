@@ -1,0 +1,68 @@
+########################################
+# OS / System files
+########################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+########################################
+# IDE files
+########################################
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+########################################
+# Java / Maven
+########################################
+*.class
+*.log
+
+# Maven target folders (IMPORTANT)
+Server/target/
+Server/.mvn/wrapper/maven-wrapper.jar
+
+########################################
+# Spring Boot
+########################################
+Server/logs/
+Server/*.log
+
+########################################
+# Environment / Secrets
+########################################
+Server/src/main/resources/application.properties
+Server/src/main/resources/application-dev.properties
+Server/src/main/resources/application-prod.properties
+.env
+
+########################################
+# Node (if frontend added later)
+########################################
+node_modules/
+dist/
+build/
+
+########################################
+# Temporary / Backup
+########################################
+*.tmp
+*.bak
+*.swp
+*~
+########################################
+# Database files
+*.db
+*.sqlite
